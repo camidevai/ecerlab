@@ -1,0 +1,11 @@
+Instrucciones para el completado de la Ficha de Simulación ("C:\Users\Camila\Desktop\ecerlab\docs\perfiles_ciberseguridad\analista\instrumentos_avanzados\FICHA DE INSTRUCCIONES ANALISTA CIBERSEGURIDAD.docx"):
+
+De acuerdo al perfil de analista de ciberseguridad ("C:\Users\Camila\Desktop\ecerlab\docs\perfiles_ciberseguridad\analista\instrumentos_avanzados\PERFIL ANALISTA DE CIBERCESURIDAD.pdf"), construye sobre la ficha completando el texto que falta sobre
+
+1. ESCENARIO DE SIMULACIÓN: Debe ser un escenario ficticio que ponga a prueba al perfil evaluado. Toda herramienta necesaria por el perfil para completar las actividades también debe construirse, por ejemplo, documentos word, pdf's, ficheros éxcel, y cualquier artefacto que deba utilizar el perfil durante la simulación (de no más de 60 minutos). Por ejemplo, si el perfil tuviese que revisar un reporte generado por X sistema, para analizar los logs de seguridad de X día y hora, ese reporte y su detalle (simulado) debe quedar a su disposición en el formato que corresponda, con todos los datos que sean necesarios (simulados) para efectos de la actividad.
+
+Debe ser posible realizarlo en una prueba online con una persona externa.
+
+Como se trata de una simulación, no tenemos acceso a ninguna plataforma real; por lo tanto, todo será trabajado en base a supuestos. Aun así, el usuario debe contar con todas las herramientas necesarias para ejecutar correctamente la simulación.
+
+Las preguntas deben ser simples y estar orientadas a evaluar su comportamiento en relación con el perfil, de acuerdo a la UCL respectivas que se están evaluando.
